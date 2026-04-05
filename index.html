@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mile Stone Moving &amp; Storage</title>
+    <!-- Google Fonts and Font Awesome for typography and icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/a4d36db354.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Site favicon -->
+    <link rel="icon" href="images/milestone_favicon_icon.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header and Navigation -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <!-- Company logo image -->
+          <img src="images/milestone_logo_web.png" alt="Mile Stone Moving &amp; Storage logo" />
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#countries">Countries</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <!-- Track button links to the track section -->
+            <a href="#track" class="btn btn-secondary nav-btn" title="Track your move"
+              >Track</a
+            >
+          </li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <h1>Mile Stone Moving &amp; Storage</h1>
+        <p>
+          Your trusted partner for local and international moves, storage and
+          logistics. Start your journey with the professionals today.
+        </p>
+        <div class="hero-buttons">
+          <!-- Trigger the quote modal instead of navigating to a separate section -->
+          <a href="#" id="openQuote" class="btn btn-primary" data-open="quote">Get a Quote</a>
+          <a href="#track" class="btn btn-secondary">Track Your Move</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2>About Us</h2>
+        <p>
+          Mile Stone Moving &amp; Storage has been helping families and businesses
+          relocate for years. Our mission is to remove the stress from your
+          move by providing reliable, secure and affordable services. From
+          packing and transportation to secure storage solutions, our team of
+          trained professionals handles every step with care.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+          <!-- Residential moving service card -->
+          <div class="service-card">
+            <img src="images/living.jpg" alt="Residential moving" class="service-image" />
+            <h3>Residential Moving</h3>
+            <p>
+              Efficient and safe moving services for homes and apartments. We plan every detail to ensure a smooth, stress‑free experience.
+            </p>
+          </div>
+          <!-- Office relocation service card -->
+          <div class="service-card">
+            <img src="images/corporate.jpg" alt="Corporate relocation" class="service-image" />
+            <h3>Office & Corporate</h3>
+            <p>
+              Relocating your business? Our team coordinates office moves from start to finish to minimize downtime and keep your team productive.
+            </p>
+          </div>
+          <!-- Storage & packing service card -->
+          <div class="service-card">
+            <img src="images/storage.jpg" alt="Storage and packing" class="service-image" />
+            <h3>Storage &amp; Packing</h3>
+            <p>
+              Need a secure place to store your items? Our climate‑controlled facilities keep your possessions safe for short or long term and our team expertly packs them for transport.
+            </p>
+          </div>
+          <!-- Packing & Unpacking service card -->
+          <div class="service-card">
+            <img src="images/hero-bg.png" alt="Long distance moving" class="service-image" />
+            <h3>Long‑Distance</h3>
+            <p>
+              Moving across provinces or internationally? Our logistics expertise ensures your belongings arrive on time and intact, no matter the distance.
+            </p>
+          </div>
+          <!-- Piano moving service card -->
+          <div class="service-card">
+            <img src="images/piano.jpg" alt="Piano moving and storage" class="service-image" />
+            <h3>Piano Moving &amp; Storage</h3>
+            <p>
+              Whether you need to transport a grand piano across town or store it securely, our specialists use the right equipment to protect your instrument.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Countries Section -->
+    <section id="countries" class="section countries-section">
+      <div class="container">
+        <h2>Where We Operate</h2>
+        <p>
+          We deliver our moving services in the following countries. Our
+          international network allows us to handle moves across the globe.
+        </p>
+        <div class="map-wrapper">
+          <img src="images/world-map.png" alt="World map" />
+          <div class="country-flags">
+            <div class="flag-item">
+              <img src="https://flagcdn.com/w80/us.png" alt="United States flag" />
+              <span>United States</span>
+            </div>
+            <div class="flag-item">
+              <img src="https://flagcdn.com/w80/gb.png" alt="United Kingdom flag" />
+              <span>United Kingdom</span>
+            </div>
+            <div class="flag-item">
+              <img src="https://flagcdn.com/w80/ca.png" alt="Canada flag" />
+              <span>Canada</span>
+            </div>
+            <div class="flag-item">
+              <img src="https://flagcdn.com/w80/au.png" alt="Australia flag" />
+              <span>Australia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Track Section -->
+    <section id="track" class="section track-section">
+      <div class="container">
+        <h2>Track Your Move</h2>
+        <p>Enter your tracking ID below to receive an update on your shipment.</p>
+        <form class="track-form" action="https://formsubmit.co/contact@movewithmilestone.com" method="POST">
+          <input type="hidden" name="_captcha" value="false" />
+          <input
+            type="text"
+            name="trackingId"
+            placeholder="Enter Tracking ID"
+            required
+          />
+          <button type="submit">Track Now</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Commitment Section -->
+    <section id="commitment" class="section commitment-section">
+      <div class="container commitment-container">
+        <div class="commitment-text">
+          <h2>Our Commitment to Safety</h2>
+          <p>
+            We understand the importance of entrusting your prized possessions
+            to a moving company. That's why we follow strict safety
+            protocols, using high‑quality packing materials and modern
+            equipment. Every member of our team undergoes rigorous
+            training to ensure that your belongings are handled with
+            expertise from start to finish.
+          </p>
+          <ul>
+            <li>Fully insured and licensed movers</li>
+            <li>High‑quality protective equipment</li>
+            <li>Clean, well‑maintained trucks</li>
+            <li>Real‑time tracking and updates</li>
+          </ul>
+        </div>
+        <div class="commitment-image">
+          <i class="fas fa-people-carry fa-5x"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="section whyus-section">
+      <div class="container">
+        <h2>Why Choose Mile Stone?</h2>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="icon"><i class="fas fa-thumbs-up"></i></div>
+            <h3>Trusted Experts</h3>
+            <p>
+              Our experienced team has successfully completed hundreds of
+              moves across the globe.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="icon"><i class="fas fa-clock"></i></div>
+            <h3>On‑Time Delivery</h3>
+            <p>
+              We pride ourselves on delivering your goods on schedule and
+              keeping you informed every step of the way.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="icon"><i class="fas fa-dollar-sign"></i></div>
+            <h3>Transparent Pricing</h3>
+            <p>
+              No hidden fees. We offer clear, competitive pricing tailored
+              to your specific needs.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="icon"><i class="fas fa-headset"></i></div>
+            <h3>24/7 Support</h3>
+            <p>
+              Our customer service team is available around the clock to
+              answer your questions and help with any concerns.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section team-section">
+      <div class="container">
+        <h2>Meet the Team</h2>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="avatar"><i class="fas fa-user-tie"></i></div>
+            <h3>John M.</h3>
+            <p>Driver of the Month</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar"><i class="fas fa-user-friends"></i></div>
+            <h3>Team Alpha</h3>
+            <p>Packing Crew of the Month</p>
+          </div>
+          <div class="team-card">
+            <div class="avatar"><i class="fas fa-user-check"></i></div>
+            <h3>Sarah K.</h3>
+            <p>Customer Support Star</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section">
+      <div class="container">
+        <h2>What Our Customers Are Saying</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <img src="images/testimonial1.jpg" alt="Customer portrait" />
+            <p>
+              “Mile Stone helped me move across the country without a single
+              scratch on my furniture. Their team was punctual and
+              professional!”
+            </p>
+            <h4>– Alex D.</h4>
+          </div>
+          <div class="testimonial-card">
+            <img src="images/testimonial2.jpg" alt="Customer portrait" />
+            <p>
+              “Great service from start to finish. I especially appreciated
+              the real‑time tracking. Highly recommend!”
+            </p>
+            <h4>– Priya S.</h4>
+          </div>
+          <div class="testimonial-card">
+            <!-- Third testimonial with portrait photo -->
+            <img src="images/testimonial3a.jpg" alt="Customer portrait" />
+            <p>
+              “We stored our belongings with Mile Stone while renovating
+              our home. Everything was safe, secure and returned in
+              perfect condition.”
+            </p>
+            <h4>– Mike & Jessica</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote CTA Section -->
+    <section id="quote" class="section quote-section">
+      <div class="container quote-container">
+        <h2>Ready to Get Moving?</h2>
+        <p>
+          Use the form below to request a free quote. We'll respond promptly
+          with an estimate tailored to your needs.
+        </p>
+        <a href="#contact" class="btn btn-primary">Request a Quote</a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-wrapper">
+          <form
+            action="https://formsubmit.co/contact@movewithmilestone.com"
+            method="POST"
+            class="contact-form"
+          >
+            <!-- Formsubmit instructions: use hidden inputs to disable captcha and specify redirect -->
+            <input type="hidden" name="_captcha" value="false" />
+            <input
+              type="text"
+              name="name"
+              placeholder="Your Name"
+              required
+            />
+            <input
+              type="email"
+              name="email"
+              placeholder="Your Email"
+              required
+            />
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Tell us about your move..."
+              required
+            ></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+          <div class="contact-info">
+            <h3>Get in Touch</h3>
+            <p><i class="fas fa-envelope"></i> contact@movewithmilestone.com</p>
+            <p><i class="fas fa-phone-alt"></i> 980 393 7794</p>
+            <p><i class="fas fa-globe"></i> milestonestoragemover.com</p>
+            <p>
+              We’re here to answer your questions and help you plan a stress‑free
+              move. Reach out anytime!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-container">
+        <p>
+          © <strong>Mile Stone Moving &amp; Storage</strong> 2026. All rights
+          reserved.
+        </p>
+        <p>
+          <a href="mailto:contact@movewithmilestone.com"
+            >contact@movewithmilestone.com</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <!-- Quote Modal (hidden by default) -->
+    <div id="quote-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2>Request a Free Moving Quote</h2>
+        <form action="https://formsubmit.co/contact@movewithmilestone.com" method="POST">
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <input type="tel" name="phone" placeholder="Phone Number" required />
+          <select name="move_type" required>
+            <option value="" disabled selected>Select Move Type</option>
+            <option value="Residential Moving">Residential Moving</option>
+            <option value="Office & Corporate">Office & Corporate</option>
+            <option value="Storage & Packing">Storage & Packing</option>
+            <option value="Long Distance">Long Distance</option>
+            <option value="Piano Moving & Storage">Piano Moving & Storage</option>
+          </select>
+          <input type="date" name="move_date" placeholder="Moving Date" />
+          <input type="text" name="moving_from" placeholder="Moving From (Address)" />
+          <input type="text" name="moving_to" placeholder="Moving To (Address)" />
+          <textarea name="details" rows="4" placeholder="Tell us more about your move"></textarea>
+          <button type="submit" class="btn btn-primary">Request My Free Quote</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- JavaScript for mobile navigation -->
+    <script src="script.js"></script>
+  </body>
+</html>
